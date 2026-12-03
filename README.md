@@ -20,5 +20,5 @@
 - Semester 1 lab projects and building daily problem-solving habits
 
 ## Connect With Me
-- LinkedIn: []
+- LinkedIn: [www.linkedin.com/in/rishabh-dabas-b50542431]
 - Email: [2601420035@krmu.edu.in]
